@@ -1,0 +1,10 @@
+{
+    "ffmpeg_path": "ffmpeg",
+    "rtmp_url": "rtmp://localhost/live/stream",
+    "hls_output_path": "C:/xampp/htdocs/estraha/public/live/stream.m3u8",
+    "resolution": "1280x720",
+    "fps": 30,
+    "bitrate": "3000k",
+    "mode": "hls",
+    "allowed_ips": ["127.0.0.1", "::1"]
+}

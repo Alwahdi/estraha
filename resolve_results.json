@@ -1,0 +1,32 @@
+[
+    {
+        "input": "assets/images/logo.png",
+        "url": "/estraha/public/assets/images/logo.png",
+        "thumb": "/estraha/public/assets/images/logo.png"
+    },
+    {
+        "input": "public/assets/images/logo.png",
+        "url": "/estraha/public/assets/images/logo.png",
+        "thumb": "/estraha/public/assets/images/logo.png"
+    },
+    {
+        "input": "D:/Media/Movies/folder.jpg",
+        "url": "/estraha/public/stream?file=RDovTWVkaWEvTW92aWVzL2ZvbGRlci5qcGc",
+        "thumb": "/estraha/public/stream?file=RDovTWVkaWEvTW92aWVzL2ZvbGRlci5qcGc&thumb=1"
+    },
+    {
+        "input": "C:\\Users\\Public\\Pictures\\sample.png",
+        "url": "/estraha/public/stream?file=QzpcVXNlcnNcUHVibGljXFBpY3R1cmVzXHNhbXBsZS5wbmc",
+        "thumb": "/estraha/public/stream?file=QzpcVXNlcnNcUHVibGljXFBpY3R1cmVzXHNhbXBsZS5wbmc&thumb=1"
+    },
+    {
+        "input": "/estraha/public/assets/images/logo.png",
+        "url": "/estraha/public/assets/images/logo.png",
+        "thumb": "/estraha/public/assets/images/logo.png"
+    },
+    {
+        "input": "http://example.com/image.jpg",
+        "url": "http://example.com/image.jpg",
+        "thumb": "http://example.com/image.jpg"
+    }
+]

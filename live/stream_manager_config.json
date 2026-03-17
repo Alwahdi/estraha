@@ -1,0 +1,51 @@
+{
+    "ffmpeg_path": "C:\\Users\\SaDDaM\\source\\repos\\WinFormsApp1\\WinFormsApp1\\bin\\Debug\\net8.0-windows\\ffmpeg\\ffmpeg.exe",
+    "nginx_bin": "C:\\Users\\SaDDaM\\source\\repos\\WinFormsApp1\\WinFormsApp1\\bin\\Debug\\net8.0-windows\\nginx\\nginx_x64.exe",
+    "nginx_prefix": "C:\\Users\\SaDDaM\\source\\repos\\WinFormsApp1\\WinFormsApp1\\bin\\Debug\\net8.0-windows\\nginx",
+    "nginx_conf": "C:\\Users\\SaDDaM\\source\\repos\\WinFormsApp1\\WinFormsApp1\\bin\\Debug\\net8.0-windows\\nginx\\nginx.conf",
+    "channels": {
+        "ch1": {
+            "action": "start_channel",
+            "id": "ch1",
+            "input_type": "window",
+            "audio_name": "auto",
+            "resolution": "1280:720",
+            "out_mode": "hls",
+            "video_name": "One Piece Movie 1 The Movie [BD 1280x720 x264 AAC 2ch @ RUELL] - VLC media player",
+            "pid": 0,
+            "started_at": 1770969967
+        }
+    },
+    "auto_restart_enabled": true,
+    "restart_delay_seconds": 5,
+    "max_restart_attempts": 5,
+    "health_stale_seconds": 15,
+    "hls_base_dir": "C:\\Users\\SaDDaM\\source\\repos\\WinFormsApp1\\WinFormsApp1\\bin\\Debug\\net8.0-windows\\live\\logs\\hls",
+    "hls_time": 4,
+    "hls_list_size": 6,
+    "abr_default_profiles": [
+        {
+            "name": "1080p",
+            "resolution": "1920:1080",
+            "vbit": "5000k",
+            "abit": "192k",
+            "fps": 30
+        },
+        {
+            "name": "720p",
+            "resolution": "1280:720",
+            "vbit": "3000k",
+            "abit": "128k",
+            "fps": 30
+        },
+        {
+            "name": "480p",
+            "resolution": "854:480",
+            "vbit": "1500k",
+            "abit": "128k",
+            "fps": 30
+        }
+    ],
+    "monitors": [],
+    "updated_at": 1770969969
+}

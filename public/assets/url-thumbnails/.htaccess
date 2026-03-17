@@ -1,0 +1,12 @@
+# السماح بالوصول إلى الصور فقط
+<FilesMatch "\.(jpg|jpeg|png|gif|webp)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# منع الوصول إلى ملف mapping.json
+<Files "mapping.json">
+    Order Deny,Allow
+    Deny from all
+</Files>
+

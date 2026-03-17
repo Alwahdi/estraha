@@ -1,0 +1,7 @@
+{
+    "ffmpeg_path": "D:\\Live\\ffmpeg\\ffmpeg.exe",
+    "nginx_bin": "D:\\Debug\\nginx\\nginx_x64.exe",
+    "nginx_prefix": "D:\\Debug\\nginx",
+    "nginx_conf": "D:\\Debug\\nginx\\conf\\nginx.conf",
+    "channels": []
+}

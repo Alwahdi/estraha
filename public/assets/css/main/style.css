@@ -1,0 +1,104 @@
+
+.folder-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.media-thumbnail {
+    background-size: cover;
+    background-position: center;
+    transition: all 0.3s ease;
+}
+
+.media-thumbnail:hover {
+    opacity: 0.8;
+}
+
+.breadcrumb-item:not(:last-child)::after {
+    content: '/';
+    margin: 0 8px;
+    color: #64748b;
+}
+
+.search-container {
+    transition: all 0.3s ease;
+}
+.search-container.focused {
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3);
+}
+.nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+}
+.nav-link:hover {
+    color: #3b82f6;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    right: 0;
+    width: 0;
+    height: 2px;
+    background-color: #3b82f6;
+    transition: width 0.3s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+    left: 0;
+}
+.dropdown-menu {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+.dropdown:hover .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.media-thumbnail {
+    background-image: url(../../images/effect.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* ضمان ملء جميع الصور المصغرة للحاوية بالكامل */
+.media-thumbnail img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    min-width: 100% !important;
+    min-height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.media-thumbnail {
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* هذه الخصائص يجب أن تكون مضمنة في Tailwind CSS إذا كنت تستخدم فئة 'truncate' */
+.truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+/* يمكنك إضافة هذا إذا أردت التحكم اليدوي */
+.folder-name.expanded, .file-name.expanded {
+    white-space: normal !important;
+    overflow: visible !important;
+    text-overflow: unset !important;
+}
+

@@ -1,0 +1,450 @@
+{
+    "version": 1,
+    "schema_version": 1,
+    "updated_at": "2026-01-27T05:25:48+00:00",
+    "scope": "global",
+    "current": {
+        "preset": "pure-black",
+        "colors": {
+            "background": "#000000",
+            "surface": "#000000",
+            "primary": "#000000",
+            "secondary": "#000000",
+            "accent": "#000000",
+            "border": "#000000",
+            "hover": "#000000",
+            "focus": "#000000",
+            "text_main": "#000000",
+            "text_muted": "#000000"
+        },
+        "direction": {
+            "site": "rtl",
+            "files": "auto",
+            "folders": "auto"
+        },
+        "align": {
+            "titles": "center",
+            "files": "center",
+            "folders": "center",
+            "description": "center"
+        },
+        "font_sizes": {
+            "files": 14,
+            "folders": 15
+        },
+        "shadow": {
+            "mode": "custom",
+            "offset_x": 2,
+            "offset_y": 1,
+            "blur": 2,
+            "opacity": 0.55
+        },
+        "font": {
+            "family": "Changa",
+            "weights": "300;400;500;700;800;900",
+            "source": "google"
+        },
+        "auto_dark": {
+            "enabled": false,
+            "preset": "pure-black"
+        },
+        "logo": {
+            "url": "",
+            "height": "40px",
+            "text": "الموقع",
+            "show_text": true
+        },
+        "design": {
+            "radius": "lg",
+            "button_style": "flat",
+            "container_width": "full"
+        },
+        "disabled": {
+            "shadow": false,
+            "alignment": false,
+            "direction": false
+        }
+    },
+    "presets": {
+        "blue-modern": {
+            "name": "الأزرق العصري",
+            "colors": {
+                "background": "#0b1020",
+                "surface": "#131a2a",
+                "primary": "#3b82f6",
+                "secondary": "#6366f1",
+                "accent": "#22d3ee",
+                "border": "#1f2a44",
+                "hover": "#1a2238",
+                "focus": "#93c5fd",
+                "text_main": "#f8fafc",
+                "text_muted": "#cbd5e1"
+            },
+            "design": {
+                "radius": "lg",
+                "button_style": "gradient",
+                "container_width": "full"
+            }
+        },
+        "dark-green": {
+            "name": "الأخضر الداكن",
+            "colors": {
+                "background": "#0b1b14",
+                "surface": "#10261c",
+                "primary": "#16a34a",
+                "secondary": "#22c55e",
+                "accent": "#86efac",
+                "border": "#1f3a2b",
+                "hover": "#163122",
+                "focus": "#86efac",
+                "text_main": "#f0fdf4",
+                "text_muted": "#bbf7d0"
+            },
+            "design": {
+                "radius": "md",
+                "button_style": "flat",
+                "container_width": "boxed"
+            }
+        },
+        "dark-brown": {
+            "name": "البني الداكن",
+            "colors": {
+                "background": "#1a120c",
+                "surface": "#24170f",
+                "primary": "#b45309",
+                "secondary": "#d97706",
+                "accent": "#f59e0b",
+                "border": "#3b2716",
+                "hover": "#2f1f13",
+                "focus": "#fbbf24",
+                "text_main": "#fff7ed",
+                "text_muted": "#fed7aa"
+            },
+            "design": {
+                "radius": "sm",
+                "button_style": "outline",
+                "container_width": "wide"
+            }
+        },
+        "pure-black": {
+            "name": "أسود خالص",
+            "colors": {
+                "background": "#000000",
+                "surface": "#0b0b0b",
+                "primary": "#e11d48",
+                "secondary": "#9333ea",
+                "accent": "#f97316",
+                "border": "#1f1f1f",
+                "hover": "#111111",
+                "focus": "#f97316",
+                "text_main": "#f8fafc",
+                "text_muted": "#94a3b8"
+            },
+            "design": {
+                "radius": "none",
+                "button_style": "flat",
+                "container_width": "full"
+            }
+        },
+        "clean-white": {
+            "name": "أبيض نظيف",
+            "colors": {
+                "background": "#f8fafc",
+                "surface": "#ffffff",
+                "primary": "#2563eb",
+                "secondary": "#4f46e5",
+                "accent": "#0ea5e9",
+                "border": "#e2e8f0",
+                "hover": "#f1f5f9",
+                "focus": "#93c5fd",
+                "text_main": "#0f172a",
+                "text_muted": "#475569"
+            },
+            "design": {
+                "radius": "lg",
+                "button_style": "glass",
+                "container_width": "boxed"
+            }
+        },
+        "ocean-night": {
+            "name": "ليلة المحيط",
+            "colors": {
+                "background": "#071a2c",
+                "surface": "#0b2238",
+                "primary": "#0ea5e9",
+                "secondary": "#22d3ee",
+                "accent": "#38bdf8",
+                "border": "#12314e",
+                "hover": "#0f2a44",
+                "focus": "#7dd3fc",
+                "text_main": "#e0f2fe",
+                "text_muted": "#bae6fd"
+            },
+            "design": {
+                "radius": "xl",
+                "button_style": "gradient",
+                "container_width": "wide"
+            }
+        },
+        "sunset-glow": {
+            "name": "توهّج الغروب",
+            "colors": {
+                "background": "#1b0f1a",
+                "surface": "#261124",
+                "primary": "#f97316",
+                "secondary": "#f43f5e",
+                "accent": "#fb7185",
+                "border": "#3b1b2f",
+                "hover": "#2f1530",
+                "focus": "#fdba74",
+                "text_main": "#fff7ed",
+                "text_muted": "#fecdd3"
+            },
+            "design": {
+                "radius": "full",
+                "button_style": "gradient",
+                "container_width": "full"
+            }
+        },
+        "emerald-glass": {
+            "name": "زمردي زجاجي",
+            "colors": {
+                "background": "#0b1f1b",
+                "surface": "#102a25",
+                "primary": "#10b981",
+                "secondary": "#34d399",
+                "accent": "#6ee7b7",
+                "border": "#1b3b34",
+                "hover": "#15332c",
+                "focus": "#a7f3d0",
+                "text_main": "#ecfdf5",
+                "text_muted": "#bbf7d0"
+            },
+            "design": {
+                "radius": "md",
+                "button_style": "glass",
+                "container_width": "boxed"
+            }
+        },
+        "royal-purple": {
+            "name": "بنفسجي ملكي",
+            "colors": {
+                "background": "#140b2d",
+                "surface": "#1b1038",
+                "primary": "#8b5cf6",
+                "secondary": "#a855f7",
+                "accent": "#c084fc",
+                "border": "#2b1850",
+                "hover": "#221241",
+                "focus": "#ddd6fe",
+                "text_main": "#f5f3ff",
+                "text_muted": "#ddd6fe"
+            },
+            "design": {
+                "radius": "lg",
+                "button_style": "gradient",
+                "container_width": "wide"
+            }
+        },
+        "graphite": {
+            "name": "غرافيت",
+            "colors": {
+                "background": "#0f1115",
+                "surface": "#171a21",
+                "primary": "#64748b",
+                "secondary": "#94a3b8",
+                "accent": "#e2e8f0",
+                "border": "#2b3240",
+                "hover": "#1c2029",
+                "focus": "#cbd5f5",
+                "text_main": "#f8fafc",
+                "text_muted": "#cbd5e1"
+            },
+            "design": {
+                "radius": "sm",
+                "button_style": "flat",
+                "container_width": "boxed"
+            }
+        },
+        "mint-cream": {
+            "name": "نعناع كريمي",
+            "colors": {
+                "background": "#f0fdfa",
+                "surface": "#ffffff",
+                "primary": "#0f766e",
+                "secondary": "#14b8a6",
+                "accent": "#2dd4bf",
+                "border": "#ccfbf1",
+                "hover": "#ecfeff",
+                "focus": "#99f6e4",
+                "text_main": "#134e4a",
+                "text_muted": "#0f766e"
+            },
+            "design": {
+                "radius": "xl",
+                "button_style": "glass",
+                "container_width": "boxed"
+            }
+        },
+        "new-year-night": {
+            "name": "ليلة رأس السنة",
+            "colors": {
+                "background": "#0b0f1a",
+                "surface": "#121826",
+                "primary": "#fbbf24",
+                "secondary": "#f59e0b",
+                "accent": "#38bdf8",
+                "border": "#1f2a44",
+                "hover": "#162033",
+                "focus": "#fde68a",
+                "text_main": "#f8fafc",
+                "text_muted": "#cbd5e1"
+            },
+            "design": {
+                "radius": "lg",
+                "button_style": "gradient",
+                "container_width": "full"
+            }
+        },
+        "new-year-gold": {
+            "name": "ذهبي رأس السنة",
+            "colors": {
+                "background": "#120f0a",
+                "surface": "#1a150e",
+                "primary": "#f59e0b",
+                "secondary": "#fbbf24",
+                "accent": "#f97316",
+                "border": "#2b2217",
+                "hover": "#221a12",
+                "focus": "#fde68a",
+                "text_main": "#fff7ed",
+                "text_muted": "#fed7aa"
+            },
+            "design": {
+                "radius": "lg",
+                "button_style": "gradient",
+                "container_width": "full"
+            }
+        },
+        "ramadan-kareem": {
+            "name": "رمضان كريم",
+            "colors": {
+                "background": "#020617",
+                "surface": "#0f172a",
+                "primary": "#d4af37",
+                "secondary": "#c5a059",
+                "accent": "#ffd700",
+                "border": "#1e293b",
+                "hover": "#111b2e",
+                "focus": "#ead69e",
+                "text_main": "#f8fafc",
+                "text_muted": "#ead69e"
+            },
+            "design": {
+                "radius": "xl",
+                "button_style": "gradient",
+                "container_width": "wide"
+            }
+        },
+        "ramadan-kareem-2": {
+            "name": "رمضان كريم 2",
+            "colors": {
+                "background": "#020617",
+                "surface": "#0f172a",
+                "primary": "#fbbf24",
+                "secondary": "#c5a059",
+                "accent": "#fbbf24",
+                "border": "#1e293b",
+                "hover": "#111b2e",
+                "focus": "#ead69e",
+                "text_main": "#f8fafc",
+                "text_muted": "#ead69e"
+            },
+            "design": {
+                "radius": "xl",
+                "button_style": "gradient",
+                "container_width": "wide"
+            }
+        },
+        "neon-cyan": {
+            "name": "نيون سماوي",
+            "colors": {
+                "background": "#05060a",
+                "surface": "#0b0f17",
+                "primary": "#00f5ff",
+                "secondary": "#00d4ff",
+                "accent": "#22e3ff",
+                "border": "#153042",
+                "hover": "#0f1a2a",
+                "focus": "#7df9ff",
+                "text_main": "#e6fbff",
+                "text_muted": "#b6f5ff"
+            },
+            "design": {
+                "radius": "md",
+                "button_style": "glass",
+                "container_width": "full"
+            }
+        },
+        "neon-purple": {
+            "name": "نيون بنفسجي",
+            "colors": {
+                "background": "#08040f",
+                "surface": "#120a1f",
+                "primary": "#a855f7",
+                "secondary": "#d946ef",
+                "accent": "#f0abfc",
+                "border": "#2b1540",
+                "hover": "#1a0f2a",
+                "focus": "#f5d0fe",
+                "text_main": "#faf5ff",
+                "text_muted": "#e9d5ff"
+            },
+            "design": {
+                "radius": "lg",
+                "button_style": "gradient",
+                "container_width": "boxed"
+            }
+        },
+        "neon-pink": {
+            "name": "نيون وردي",
+            "colors": {
+                "background": "#0b0509",
+                "surface": "#180a12",
+                "primary": "#ff2dd4",
+                "secondary": "#fb7185",
+                "accent": "#f9a8d4",
+                "border": "#351326",
+                "hover": "#1f0d18",
+                "focus": "#fecdd3",
+                "text_main": "#fff0f6",
+                "text_muted": "#fecdd3"
+            },
+            "design": {
+                "radius": "full",
+                "button_style": "gradient",
+                "container_width": "full"
+            }
+        },
+        "neon-green": {
+            "name": "نيون أخضر",
+            "colors": {
+                "background": "#050a06",
+                "surface": "#0b140d",
+                "primary": "#22ff88",
+                "secondary": "#10b981",
+                "accent": "#6ee7b7",
+                "border": "#173622",
+                "hover": "#0f1f15",
+                "focus": "#bbf7d0",
+                "text_main": "#ecfdf5",
+                "text_muted": "#bbf7d0"
+            },
+            "design": {
+                "radius": "none",
+                "button_style": "flat",
+                "container_width": "wide"
+            }
+        }
+    }
+}

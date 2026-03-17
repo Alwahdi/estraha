@@ -1,0 +1,4 @@
+# منع الوصول لمجلد config
+Order Allow,Deny
+Deny from all
+

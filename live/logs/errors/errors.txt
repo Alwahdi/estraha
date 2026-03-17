@@ -1,0 +1,12 @@
+[2026-02-14 21:03:31] Request: Array
+(
+    [action] => stop
+    [id] => ch1
+)
+
+[2026-02-14 21:03:35] Request: Array
+(
+    [action] => delete
+    [id] => ch1
+)
+
